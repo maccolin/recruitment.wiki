@@ -13,6 +13,6 @@ Clan MacColin is a modern historical reenactment group dedicated to best portray
 For information on how to get involved, read [CONTRIBUTORS.md](/maccolin/recruitment/blob/master/CONTRIBUTORS.md)
 
 ## Articles
-- Wanted/Needed Functions
+- [Wanted/Needed Functions](Features)
 - Loose Roadmap
 - Object type descriptions
