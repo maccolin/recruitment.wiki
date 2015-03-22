@@ -16,4 +16,3 @@ While this will likely change greatly and often, This is the basic roadmap for w
 - create contact model
 - add quick lead capture (w/ or w/o passwd)
 - add view contact HTML
-- 
