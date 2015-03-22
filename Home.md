@@ -15,4 +15,4 @@ For information on how to get involved, read [CONTRIBUTORS.md](/maccolin/recruit
 ## Articles
 - [Wanted/Needed Functions](Features)
 - Loose Roadmap
-- Object type descriptions
+- [Object type descriptions](Objects)
